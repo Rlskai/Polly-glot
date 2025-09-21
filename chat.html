@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smythe&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smythe&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">      
+        <script src="https://unpkg.com/lucide@latest"></script>
+    </head>
+    <body>
+        <header>
+            <img src="/assets/parrot.png" alt="parrot" class="Parrot-avatar">
+            <div class="header-text">
+                <h1>PollyGlot</h1>
+                <p>Perfect Translation Every Time</p>
+            </div>
+        </header>
+
+        <div class="main-container">
+            <div class="main">
+                <div id="chat-area" class="chat-area">
+                    
+                </div>
+                <div class="chat-input-container">
+                    <textarea type="text" id="user-input-chat" class="user-input"></textarea>
+                    <i data-lucide="send-horizontal" id="send-text" class="send-btn"></i>
+                </div>
+                
+                
+                
+                <form id="chat-country-selection">
+                    <label class="country-radio-label" id="country-radio-label">
+                        <input type="radio" name="choice" value="spanish" id="spanish">
+                        <img id="spanish" src="/assets/sp-flag.png" alt="spanish chat option">
+                    </label>
+
+                    <label class="country-radio-label">
+                        <input type="radio" name="choice" value="japanese" id="japanese">
+                        <img id="japanese" src="/assets/jpn-flag.png" alt="japanese chat option">
+                    </label>
+
+                    <label class="country-radio-label">
+                        <input type="radio" name="choice" value="french" id="french">
+                        <img id="french" src="/assets/fr-flag.png" alt="french chat option">
+                    </label>
+                </form>
+                
+                <a class="back-btn btn" href ="/index.html">back</a>
+                <script>lucide.createIcons()</script>
+            </div>
+        </div>
+        <script src="chat.js" type="module"></script>
+    </body>
+</html>

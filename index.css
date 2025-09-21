@@ -1,0 +1,459 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.8em;
+    background-image: url("/assets/worldmap.png");
+    background-repeat: none;
+    background-size: cover;
+    height:400px;
+    padding: 3em;
+}
+
+.Parrot-avatar{
+    width: 200px;
+}
+
+header > .header-text > h1,
+header > .header-text > p
+{
+    font-family: "Big Shoulders";
+    color: white;
+    margin: 0;
+}
+
+header > .header-text > h1{
+    font-size: 5rem;
+    color: #32CD32;
+}
+header > .header-text > p{
+    font-family: "Poppins";
+    font-size: 2rem;
+}
+
+.main-container{
+    padding: 4em 2em;
+    height: 100%;
+    flex: 1;
+    font-family: "Poppins";
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100%;
+    border-radius: 39px;
+    border: 12px solid black;
+    font-size: 2em;
+}
+
+.main > textarea,
+.main > .your-translation,
+.main > .original-text{
+    width: 90%;
+    height: 15%;
+    border: none;
+    border-radius: 20px;
+    background-color: #EFF0F4;
+    font-size: 2em;
+    padding: 0.7em 0.5em;
+}
+
+.select-language-container{
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.main > h2{
+    color: #035A9D;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 2em;
+}
+
+.selection-wrapper > input[type="radio"]{
+    width: 2em;
+    height: 2em;
+    background-color: #008BF7;
+}
+
+.selection-wrapper > label{
+    font-size: 1.4em;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: inherit;
+    width: 90%;
+    font-size: 2em;
+    background-color:#035A9D;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-weight: 600;
+    padding: 0.3em;
+    text-decoration: none;
+    margin-top: 1em;
+}
+
+
+.chat-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100%;
+    border-radius: 39px;
+    border: 12px solid black;
+    font-size: 2em;
+}
+.chat-area{
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+    overflow-y: auto;
+}
+
+.chat-input-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 5px solid black;
+    width: 90%;
+    gap: 1em;
+    padding: 1em;
+    margin-top: 1em
+}
+.send-btn{
+    bottom: 490px;
+    right: 120px;
+    width: 2em;
+    height: 2em;
+
+}
+textarea.user-input{
+    font-size: 1.5em;
+    padding: 1em;
+    width: 90%;
+    vertical-align: center;
+    border: none;
+ 
+}
+
+/* country selection */
+form#chat-country-selection{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1em;
+    gap: 1em;
+}
+
+.country-radio-label [type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .country-radio-label > img{
+    width: 150px;
+  }
+
+.country-radio-label {
+    display: inline-block;
+    margin: 10px;
+    cursor: pointer;
+  }
+
+  .country-radio-label input[type="radio"]:checked + img {
+    transform: scale(1.15);
+    z-index: 10;
+    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.4);
+  }
+.chat-area{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+}
+
+.user-message-wrapper{
+    display:flex;
+    justify-content: flex-end;
+}
+
+.user{
+    background: #65DA65;
+    max-width: 70%;
+    width: auto;
+    display: inline-block;
+    padding: 1em;
+    border-radius: 1em 1em 0 1em;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: pre-wrap;
+    hyphens: auto;
+}
+.system{
+    background: #035A9D;
+    max-width: 70%;
+    width: auto;
+    display: inline-block;
+    padding: 1em;
+    border-radius: 1em 1em 1em 0;
+    color: white;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: pre-wrap;
+    hyphens: auto;
+}
+
+@media(min-width:768px){
+    
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+    background-image: url("/assets/worldmap.png");
+    background-repeat: none;
+    background-size: cover;
+    height:500;
+    padding: 3em;
+}
+
+header > .header-text > h1{
+    font-size: 10rem;
+    color: #32CD32;
+}
+
+header > .header-text > p{
+    font-family: "Poppins";
+    font-size: 4rem;
+}
+
+.Parrot-avatar{
+    width: 15em;
+}
+
+
+
+.main > h2{
+    font-size: 3em;
+}
+
+    .main > textarea,
+    .main > .your-translation,
+    .main > .original-text{
+    width: 90%;
+    height: 20%;
+    border: none;
+    border-radius: 20px;
+    background-color: #EFF0F4;
+    font-size: 2em;
+    padding: 0.7em 0.5em;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 5em;
+    margin-bottom: 2em;
+}
+.selection-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+.select-language-container{
+    display: flex;
+    justify-content: center;
+}
+#language-form{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3em;
+}
+
+.selection-wrapper > input[type="radio"]{
+    width: 3em;
+    height: 3em;
+    background-color: #008BF7;
+    vertical-align: center;
+}
+
+.selection-wrapper > label{
+    font-size: 3em;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: inherit;
+    width: 90%;
+    font-size: 2em;
+    background-color:#035A9D;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-weight: 600;
+    padding: 0.3em;
+    text-decoration: none;
+    margin-top: 1em;
+}
+
+.new-chat-green{
+    background-color: #32CD32;
+    color: black;
+}
+.country-flag{
+    width: 1em
+}
+
+/* chat */
+
+.chat-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100%;
+    border-radius: 39px;
+    border: 12px solid black;
+    font-size: 2em;
+}
+.chat-area{
+    height: 70%;
+    width: 100%;
+    overflow: hidden;
+    overflow-y: auto;
+    width: 95%;
+}
+
+.chat-input-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 5px solid black;
+    width: 95%;
+    gap: 1em;
+    padding: 1em;
+    margin-top: 1em
+}
+.send-btn{
+    bottom: 490px;
+    right: 120px;
+    width: 2em;
+    height: 2em;
+
+}
+textarea.user-input{
+    font-size: 1.5em;
+    padding: 1em;
+    width: 95%;
+    vertical-align: center;
+    border: none;
+ 
+}
+
+/* country selection */
+form#chat-country-selection{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1em;
+    gap: 10em;
+}
+
+.country-radio-label [type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .country-radio-label > img{
+    width: 11em;
+  }
+
+.country-radio-label {
+    display: inline-block;
+    margin: 10px;
+    cursor: pointer;
+  }
+
+  .country-radio-label input[type="radio"]:checked + img {
+    transform: scale(1.15);
+    z-index: 10;
+    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.4);
+    border: 0.5em solid #035A9D;
+}
+.chat-area{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+}
+
+.user-message-wrapper{
+    display:flex;
+    justify-content: flex-end;
+}
+
+.back-btn{
+    width: 95%;
+}
+.user{
+    background: #65DA65;
+    max-width: 70%;
+    width: auto;
+    display: inline-block;
+    padding: 1em;
+    border-radius: 1em 1em 0 1em;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: pre-wrap;
+    hyphens: auto;
+    font-size: 2em;
+
+}
+.system{
+    background: #035A9D;
+    max-width: 70%;
+    width: auto;
+    display: inline-block;
+    padding: 1em;
+    border-radius: 1em 1em 1em 0;
+    color: white;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: pre-wrap;
+    hyphens: auto;
+    font-size: 2em;
+}
+
+}

@@ -1,10 +1,56 @@
 <!doctype html>
 <html>
     <head>
+        <meta charset="UTF-8"/>
         <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smythe&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smythe&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">      
     </head>
     <body>
-        <!-- Your HTML here -->
+        <header>
+            <img src="/assets/parrot.png" alt="parrot" class="Parrot-avatar">
+            <div class="header-text">
+                <h1>PollyGlot</h1>
+                <p>Perfect Translation Every Time</p>
+            </div>
+        </header>
+
+        <div class="main-container">
+            <div class="main">
+                    <h2>Text to Translate 👇</h2>
+                    <textarea name="text-to-translate" id="text-to-translate" placeholder="How are you?"></textarea>
+                    <h2>Select language 👇</h2>
+
+                    <div class="select-language-container">
+                        <form id="language-form">
+                            <div class="selection-wrapper">
+                                <input type="radio" value="french" id="french" name="language">
+                                <label for="french">French <img src="/assets/fr-flag.png" alt="france flag" class="country-flag"></label>
+                            </div>
+                            
+                            <div class="selection-wrapper">
+                                <input type="radio" value="spanish" id="spanish" name="language">
+                                <label for="Spanish">Spanish <img src="/assets/sp-flag.png" alt="france flag" class="country-flag"></label>
+                            </div>
+                            
+                            <div class="selection-wrapper">
+                                <input type="radio" value="japanese" id="japanese" name="language">
+                                <label for="Japanese">Japanese <img src="/assets/jpn-flag.png" alt="france flag" class="country-flag"></label>
+                            </div>
+                            
+                        </form> 
+                    </div>
+                    
+                <a class="btn" id="translate-btn" href= "/translation.html">
+                    Translate
+                </a>
+                <a class="btn new-chat-green" href="/chat.html">New Chat</a>
+            </div>
+        </div>
         <script src="index.js" type="module"></script>
     </body>
 </html>
